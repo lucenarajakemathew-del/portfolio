@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jake Mathew Lucenara — AI &amp; UGC Video Ads Portfolio</title>
+  <meta name="description" content="Direct-response AI &amp; UGC short-form video ads portfolio — DOG iD, Local Revival, and Uvola." />
+  <meta property="og:title" content="Jake Mathew Lucenara — AI &amp; UGC Video Ads" />
+  <meta property="og:description" content="Direct-response short-form video ads, 3D AI stories, AI drama VSLs, claymation, and multi-hook UGC batches." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="videos/batch394_hook1.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <div class="page">
+    <!-- Header / Profile -->
+    <header class="profile">
+      <div class="profile-left">
+        <div class="avatar" id="avatarFrame">
+          <img
+            src="assets/profile.jpg"
+            alt="Jake Mathew Lucenara"
+            onload="this.parentElement.classList.add('has-photo')"
+            onerror="this.remove()"
+          />
+          <span class="monogram" aria-hidden="true">JL</span>
+        </div>
+        <div class="identity">
+          <h1>Jake Mathew Lucenara</h1>
+          <p class="role">AI &amp; UGC Video Ads</p>
+        </div>
+      </div>
+
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Invert black and white" title="Invert Black &amp; White">
+        ◐
+      </button>
+    </header>
+
+    <!-- Videos -->
+    <main>
+      <section class="work" aria-label="Finished Ads">
+        <div class="work-grid" id="workGrid"></div>
+      </section>
+
+      <section class="deliver" aria-label="What I Deliver">
+        <p class="section-label">What I Deliver</p>
+        <div class="deliver-grid">
+          <div class="deliver-item">
+            <span class="deliver-num">01</span>
+            <h3>AI &amp; UGC Ads</h3>
+            <p>Vertical 9:16 product videos made for TikTok, Reels, and Meta.</p>
+          </div>
+          <div class="deliver-item">
+            <span class="deliver-num">02</span>
+            <h3>Multiple Hooks</h3>
+            <p>2–4 opening hook variations per batch for creative testing.</p>
+          </div>
+          <div class="deliver-item">
+            <span class="deliver-num">03</span>
+            <h3>Full Edit</h3>
+            <p>Clean pacing, captions, audio, and export-ready ad cuts.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact -->
+    <footer class="contact" id="contact">
+      <div class="contact-item">
+        <span class="contact-label">Gmail</span>
+        <div class="contact-row">
+          <a id="gmailLink" href="mailto:lucenarajakemathew@gmail.com">lucenarajakemathew@gmail.com</a>
+          <button id="copyEmailBtn" class="mini-btn" type="button">Copy</button>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-label">WhatsApp</span>
+        <div class="contact-row">
+          <a id="whatsappLink" href="https://wa.me/639918309662" target="_blank" rel="noopener noreferrer">+63 991 830 9662 ↗</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js?v=4"></script>
+</body>
+</html>
